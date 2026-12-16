@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crismes Fangspiel ★</title>
+<link rel="icon" href="img/star.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="screenStart">
+        <div class="overlay"></div>
+
+
+        <div id="infoScreen">
+            <div class="button" onclick="closeInfo()" id="closeButton"></div>
+            
+            <h4>How to play</h4>
+            <p><span class="highlight">Objects will fall</span> from the sky and your job is to <span class="highlight">catch</span> them all, by moving your kiwi left and right. Or maybe don't actually catch every single thing, some might
+                be harmful... <span class="highlight">Be carful!</span></p>
+
+            <p>If you can gain <span class="highlight">100 points</span>, you'll <span class="highlight">win</span> the game! That's not that easy though, since Kiwis only got <span class="highlight">3 lives</span> and not 7.</p>
+            
+            <h4>Objects</h4>
+            <p>Flash: -1 Heart</p>
+            <p>Ornament/Fruit: +1 Point</p>
+            <p>Star: +3 Points</p>
+        </div>
+
+        
+
+        <div>
+            <h1>• Kiwismas •</h1>
+            <h2>CATCH GAME</h2>
+        </div>
+
+        <div id="itemsExplainedDiv">
+            <img id="starPreview" src="img/star.png">
+            <img id="ornamentPreview" src="img/ornaments/0.png">
+            <img id="flashPreview" src="img/flash.png">
+            <p id="great">GREAT</p>
+            <p id="good">GOOD</p>
+            <p id="bad">BAD</p>
+        </div>
+
+        <div id="chooseCharacterDiv">
+            <h3>CHOOSE YOUR KIWI!</h3>
+            <div id="chooseCharacterDiv2">
+                <img class="kiwi, button" onclick="selectCharacter(this, 'treewi')" src="img/treewi.png">
+                <img class="kiwi, button" onclick="selectCharacter(this, 'snowKiwi')" src="img/snowKiwi.png">
+                <img class="kiwi, button" onclick="selectCharacter(this, 'santaKwis')" src="img/santaKwis.png">
+            </div>
+        </div>
+
+            <div class="button" id="soundMute" onclick="audioSwitch(this)"></div>
+            <div class="button" onclick="startGame()" id="startButton"><p>PLAY</p></div>
+            <div class="button" id="howToPlayButton" onclick="showInfo()"><p>?</p></div>
+    </div>
+    
+    <div id="game">
+        <div class="overlay"></div>
+
+        <div id="player"></div>
+
+        <div id="lifeDiv">
+            <img class="heart" src="img/heartWhole.png">
+            <img class="heart" src="img/heartWhole.png">
+            <img class="heart" src="img/heartWhole.png">
+        </div>
+
+        <div class="button" id="audioDiv" onclick="audioSwitch(this)"></div>
+
+        <div id="scoreDiv">
+            <img id="scoreIcon" src="img/ornaments/0.png">
+            <p id="score">0</p>
+        </div>
+        
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
