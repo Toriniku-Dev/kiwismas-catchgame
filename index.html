@@ -47,9 +47,9 @@
         <div id="chooseCharacterDiv">
             <h3>CHOOSE YOUR KIWI!</h3>
             <div id="chooseCharacterDiv2">
-                <img class="kiwi, button" onclick="selectCharacter(this, 'treewi')" src="img/treewi.png">
-                <img class="kiwi, button" onclick="selectCharacter(this, 'snowKiwi')" src="img/snowKiwi.png">
-                <img class="kiwi, button" onclick="selectCharacter(this, 'santaKwis')" src="img/santaKwis.png">
+                <img class="kiwi button" onclick="selectCharacter(this, 'treewi')" src="img/treewi.png">
+                <img class="kiwi button" onclick="selectCharacter(this, 'snowKiwi')" src="img/snowKiwi.png">
+                <img class="kiwi button" onclick="selectCharacter(this, 'santaKwis')" src="img/santaKwis.png">
             </div>
         </div>
 
@@ -59,6 +59,12 @@
     </div>
     
     <div id="game">
+        <div id="lastChance">
+            <p>⚠ LAST CHANCE! ⚠</p>
+        </div>
+
+        <p id="doublePoints">2x</p>
+
         <div class="overlay"></div>
 
         <div id="player"></div>
@@ -76,6 +82,17 @@
             <p id="score">0</p>
         </div>
         
+    </div>
+
+
+    <div id="screenGameOver">
+        <div class="overlay"></div>
+
+        <h1 id="haxi">GAME OVER</h1>
+        <p id="finalScore">Score: <span id="highlight2">67</span></p>
+
+        <div class="button" id="restartButton" onclick="startGame()"><p>RESTART</p></div>
+
     </div>
 
 <script src="script.js"></script>
